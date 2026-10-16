@@ -1,6 +1,6 @@
 # apkbuild
 
-This project is a **demonstration of how to use BuildKit** to build anything you want.
+This project is a **demonstration of how to use BuildKit** to build anything you want. Read the companion blog post: [ BuildKit: Docker's Hidden Gem That Can Build Almost Anything ](https://tuananh.net/2026/02/25/buildkit-docker-hidden-gem/)
 
 In this example, I will use BuildKit to package software into APK (Alpine) format, something similar to Chainguard's melange but more naive.
 
